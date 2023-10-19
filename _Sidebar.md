@@ -1,16 +1,16 @@
 # Getting started
-* [Introduction](./Home)
-* [[Preparations]]
-* [[Environments]]
+* ### [Introduction](./Home)
+* ### [[Preparations]]
+* ### [[Environments]]
 
 # Guides
-* [[Authentication]]
-* [[Errors]]
-* [[Report PDF]]
+* ### [[Authentication]]
+* ### [[Errors]]
+* ### [[Report PDF]]
 
 # API
-* [[Report package]]
+* ### [[Report package]]
 
 # Models
-* [[Report packet]]
-* [[MAARC report]]
+* ### [[Report packet]]
+* ### [[MAARC report]]

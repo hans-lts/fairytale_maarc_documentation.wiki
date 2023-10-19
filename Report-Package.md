@@ -1,3 +1,4 @@
+> /v1/retrieveJsonPackage
 
 Packages are the primary container for individual MAARC reports. When you request the MAARC reports for your agency, all available reports will be provided to you in a Report Package.
 

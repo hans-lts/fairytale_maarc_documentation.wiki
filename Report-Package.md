@@ -28,23 +28,23 @@ Once you parse out the overhead data and get to the `body` section, you will fin
 
 ### Properties
 
-**`status_code` *string***
+##### `status_code` *string*
 
 HTTP status code of the request you got back
 
-**`status_description` *string***
+##### `status_description` *string*
 
 Plaintext representation of the `status_code`
 
-**`bca_ori_id` *string***
+##### `bca_ori_id` *string*
 
 The ORI you provided in your initial request
 
-**`report_id` *string***
+##### `report_id` *string*
 
 A unique identifier for this request
 
-**`json_package_base64` *string***
+##### `json_package_base64` *string*
 
 A base64 encoded JSON object representing the **Report package model**. Once decoded, you can check if there are any reports available for your agency.
 
@@ -54,7 +54,7 @@ The report package model is the actual list of  [report packets] available for y
 
 ### Properties
 
-**`VA_REPORTS` *[array, null]***
+##### `VA_REPORTS` *[array, null]*
 
 Array of [report packets]. If no reports are ready, this value will be null.
 

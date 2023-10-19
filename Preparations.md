@@ -2,7 +2,7 @@ You'll need to complete several preparations before you can reach the API servic
 
 #### Application environments
 
-Because you will be required to test your application against the state's [staging environment] before full implementation, plan in advance how you will handle hosting.
+Because you will be required to test your application against the state's [staging environment](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Environments#staging) before full implementation, plan in advance how you will handle hosting.
 
 **Common implementations:**
  - Two servers: one hosting the production instance, one hosting the staging instance
@@ -15,7 +15,7 @@ You will need to provide the static IP address(s) of server where your applicati
 
 If you are using a single-server solution, let DHS know the IP is the same for both.
 
-DHS will add these IPs to their firewall (this process may take up to two weeks).
+DHS will add these IPs to their firewall **(this process may take up to two weeks)**.
 
 #### SSL certificates
 
@@ -30,7 +30,7 @@ DHS will have you make a request to their service and will extract the key at th
 
 #### API key
 
-The last step in preparing to connect to the MAARC report service is to generate an API key for your agency. You will, again, need a staging and production key. These keys can be generated from the relevant dashboard ([see environments for those links]). 
+The last step in preparing to connect to the MAARC report service is to generate an API key for your agency. You will, again, need a staging and production key. These keys can be generated from the relevant dashboard ([see environment for more](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Environments)). 
 
 **Important:** The keys have a one year expiration and at present, there is no way to automate renewal. Building a mechanism to notify you if a key expiration is approaching is recommended.
 

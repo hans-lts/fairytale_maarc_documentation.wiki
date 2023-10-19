@@ -1,5 +1,3 @@
-## Introduction
-
 The Minnesota Department of Human Services (DHS) is now offering an API for retrieving Minnesota Adult Abuse Reporting Center (MAARC) reports. Previously, the reports had been delivered only in a PDF format via email. 
 
 With the new API, law enforcement agencies now have the option to retrieve reports and process the data directly, improving efficiency and response times to these reports.

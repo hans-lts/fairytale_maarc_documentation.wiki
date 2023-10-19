@@ -1,5 +1,5 @@
 # Getting started
-* [Introduction](./Home.md)
+* [Introduction](./Home)
 * [[Preparations]]
 * [[Environments]]
 

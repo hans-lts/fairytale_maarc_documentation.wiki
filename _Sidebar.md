@@ -1,5 +1,5 @@
 # Getting started
-* [[Introduction]]
+* [[Home]]
 * [[Preparations]]
 * [[Environments]]
 

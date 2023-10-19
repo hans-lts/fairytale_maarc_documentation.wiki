@@ -10,7 +10,7 @@ DHS has split their service into two environments for testing purposes. The envi
 
 The staging environment is where most of the development API calls will be going to. MNIT can manually populate a MAARC report to be retrieved but they need to be contacted each time you need a new report.
 
-**Recommendation**: for a faster feedback loop during development, create a local endpoint which mimics the response format of a [fully populated MAARC report]. 
+**Recommendation**: for a faster feedback loop during development, create a local endpoint which mimics the response format of a [fully populated MAARC report](#). 
 
 ## Production
 

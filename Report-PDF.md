@@ -37,4 +37,4 @@ using (var writer = new BinaryWriter(File.OpenWrite(someValidPath)))
 
 [Report packet](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Report-Packet)
 
-[MAARC Report model]
+[MAARC report model](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/MAARC-Report)

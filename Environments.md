@@ -1,4 +1,4 @@
-DHS has split their service into two environments for testing purposes. The environments are named [Staging] and [Production]. Each of these environments have separate URLs, API keys, managements dashboards, and ORI formats.
+DHS has split their service into two environments for testing purposes. The environments are named **Staging** and **Production**. Each of these environments have separate URLs, API keys, managements dashboards, and ORI formats.
 
 ## Staging
 

@@ -14,5 +14,6 @@ To get started, ensure you have completed the [development preparations], define
 
 #### Guides
 
-Preparation
-Authentication
+[Preparations](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Preparations)
+
+[Authentication](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Authentication)

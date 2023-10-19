@@ -102,7 +102,3 @@ Invoke-WebRequest `
     }
 }
 ```
-
-#### Related
-[Authenticationl]
-[Report packets]

@@ -35,5 +35,6 @@ using (var writer = new BinaryWriter(File.OpenWrite(someValidPath)))
 
 #### Related
 
-[Report packet]
+[Report packet](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Report-Packet)
+
 [MAARC Report model]

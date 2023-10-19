@@ -27,5 +27,7 @@ Invoke-WebRequest `
 ```
 
 #### Related
+
 [Error codes](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Errors)
+
 [Request body format](https://github.com/hans-lts/fairytale_maarc_documentation/wiki/Report-Package#request-body)

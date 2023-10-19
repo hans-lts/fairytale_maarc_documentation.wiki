@@ -63,6 +63,16 @@ Array of [report packets]. If no reports are ready, this value will be null.
 
 Returns a series of nested objects ultimately revealing a base64 encoded string representing an object possibly containing an array of reports ready for your agency.
 
+#### Request body
+
+The request body must be formatted with the following mandatory field
+
+```javascript
+{    
+     "bca_ori_id": "{agency_ori}"
+}
+```
+
 #### Request
 
 ```powershell
